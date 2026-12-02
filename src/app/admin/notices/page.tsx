@@ -154,7 +154,7 @@ const INITIAL_NOTICES: Notice[] = [
     title: "Fall 2024 Semester Fee Installment #2 Last Date & Counter Schedule",
     author: "Bursar & Student Accounts",
     summary: "Students with pending balances are requested to execute payments through online payment gateway before late fine assessment.",
-    body: "The Finance and Accounts Directorate issues this final notice concerning the settlement of the second tuition fee tranche for AY 2024-25.\n\nUnsettled accounts as of midnight May 30, 2024 will incur a statutory daily late fine of $25 and forfeiture of automated hall ticket generation for upcoming semester assessments. Payment counters in Admin Block Ground Floor will remain operational until 18:00 daily.",
+    body: "The Finance and Accounts Directorate issues this final notice concerning the settlement of the second tuition fee tranche for AY 2024-25.\n\nUnsettled accounts as of midnight May 30, 2024 will incur a statutory daily late fine of ₹500 and forfeiture of automated hall ticket generation for upcoming semester assessments. Payment counters in Admin Block Ground Floor will remain operational until 18:00 daily.",
     audience: "Fee Defaulter Ledger",
     cadre: "student",
     enrolledCount: "384 Students Tagged",
@@ -1658,7 +1658,7 @@ export default function CampusNoticesPage() {
       {/* MODAL 2: URGENT EMERGENCY ALERT OVERRIDE */}
       {isEmergencyModalOpen && (
         <div className="fixed inset-0 z-50 bg-rose-950/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border-2 border-rose-500 shadow-2xl max-w-lg w-full p-6 space-y-4 animate-in fade-in zoom-in-95">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border-2 border-rose-500 shadow-2xl max-w-lg w-full p-6 space-y-4 animate-in fade-in zoom-in-95">
             <div className="flex items-center gap-3 text-rose-600">
               <div className="w-10 h-10 rounded-xl bg-rose-50 flex items-center justify-center shrink-0">
                 <AlertTriangle className="w-6 h-6 text-rose-600" />
@@ -1702,7 +1702,7 @@ export default function CampusNoticesPage() {
       {/* MODAL 3: SCHEDULED QUEUE */}
       {isScheduledQueueOpen && (
         <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-xl w-full p-6 space-y-4 animate-in fade-in zoom-in-95">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-xl w-full p-6 space-y-4 animate-in fade-in zoom-in-95">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2">
                 <div className="w-8 h-8 rounded-lg bg-indigo-50 flex items-center justify-center text-indigo-600">
@@ -1778,7 +1778,7 @@ export default function CampusNoticesPage() {
       {/* MODAL 4: BROADCAST CONFIG */}
       {isBroadcastConfigOpen && (
         <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-lg w-full p-6 space-y-4 animate-in fade-in zoom-in-95">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-lg w-full p-6 space-y-4 animate-in fade-in zoom-in-95">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2">
                 <div className="w-8 h-8 rounded-lg bg-indigo-50 flex items-center justify-center text-indigo-600">

@@ -805,7 +805,7 @@ export default function AccountantProfilePage() {
       {/* EDIT CONTACT DETAILS MODAL */}
       {isEditModalOpen && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border border-slate-200 max-w-md w-full shadow-2xl p-6 flex flex-col gap-4 animate-in fade-in zoom-in-95 duration-150 text-xs">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-200 max-w-md w-full shadow-2xl p-6 flex flex-col gap-4 animate-in fade-in zoom-in-95 duration-150 text-xs">
             <div className="flex items-start justify-between border-b border-slate-200 pb-3">
               <div className="flex items-center gap-2">
                 <div className="p-2 bg-slate-100 text-[#3D405B] rounded-lg">
@@ -905,7 +905,7 @@ export default function AccountantProfilePage() {
       {/* CASHIER CREDENTIAL ID CARD MODAL */}
       {isCredentialIdModalOpen && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border border-slate-200 max-w-md w-full shadow-2xl p-6 flex flex-col gap-4 animate-in fade-in zoom-in-95 duration-150 text-xs">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-200 max-w-md w-full shadow-2xl p-6 flex flex-col gap-4 animate-in fade-in zoom-in-95 duration-150 text-xs">
             <div className="flex items-start justify-between border-b border-slate-200 pb-3">
               <div className="flex items-center gap-2">
                 <div className="p-2 bg-slate-100 text-[#3D405B] rounded-lg">
@@ -992,7 +992,7 @@ export default function AccountantProfilePage() {
       {/* SECURITY PIN UPDATE MODAL */}
       {isSecurityModalOpen && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border border-slate-200 max-w-md w-full shadow-2xl p-6 flex flex-col gap-4 animate-in fade-in zoom-in-95 duration-150 text-xs">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-200 max-w-md w-full shadow-2xl p-6 flex flex-col gap-4 animate-in fade-in zoom-in-95 duration-150 text-xs">
             <div className="flex items-start justify-between border-b border-slate-200 pb-3">
               <div className="flex items-center gap-2">
                 <div className="p-2 bg-slate-100 text-[#3D405B] rounded-lg">

@@ -1075,7 +1075,7 @@ export default function StaffIdCardPage() {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative max-w-sm w-full bg-white rounded-2xl overflow-hidden shadow-2xl animate-in zoom-in-95 duration-200"
+            className="max-h-[90vh] overflow-y-auto relative max-w-sm w-full bg-white rounded-2xl shadow-2xl animate-in zoom-in-95 duration-200"
           >
             <button
               onClick={() => setZoomCard(null)}

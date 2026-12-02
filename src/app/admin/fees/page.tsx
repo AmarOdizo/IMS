@@ -950,7 +950,7 @@ export default function FeesManagementPage() {
       {/* MODAL: Official Receipt Preview */}
       {isReceiptModalOpen && activeReceipt && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs">
-          <div className="bg-white rounded-2xl shadow-2xl border border-slate-200/80 max-w-lg w-full overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl shadow-2xl border border-slate-200/80 max-w-lg w-full animate-in fade-in zoom-in-95 duration-200">
             {/* Header */}
             <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/70">
               <div className="flex items-center gap-2 text-indigo-700 font-semibold">
@@ -1014,30 +1014,32 @@ export default function FeesManagementPage() {
               </div>
 
               {/* Breakdown Table */}
-              <table className="w-full text-left text-[11px]">
-                <thead>
-                  <tr className="border-b border-slate-200 text-slate-400 uppercase text-[10px]">
-                    <th className="py-1">Fee Description</th>
-                    <th className="py-1 text-right">Amount</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100">
-                  <tr>
-                    <td className="py-1.5 font-medium text-slate-800">{activeReceipt.feeHead}</td>
-                    <td className="py-1.5 text-right font-bold text-slate-900">
-                      ₹{activeReceipt.amount.toLocaleString("en-IN")}
-                    </td>
-                  </tr>
-                </tbody>
-                <tfoot>
-                  <tr className="border-t-2 border-slate-900 font-bold text-slate-900">
-                    <td className="pt-2 uppercase">Total Settled</td>
-                    <td className="pt-2 text-right text-sm">
-                      ₹{activeReceipt.amount.toLocaleString("en-IN")}
-                    </td>
-                  </tr>
-                </tfoot>
-              </table>
+              <div className="overflow-x-auto w-full">
+                <table className="w-full text-left text-[11px]">
+                  <thead>
+                    <tr className="border-b border-slate-200 text-slate-400 uppercase text-[10px]">
+                      <th className="py-1">Fee Description</th>
+                      <th className="py-1 text-right">Amount</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100">
+                    <tr>
+                      <td className="py-1.5 font-medium text-slate-800">{activeReceipt.feeHead}</td>
+                      <td className="py-1.5 text-right font-bold text-slate-900">
+                        ₹{activeReceipt.amount.toLocaleString("en-IN")}
+                      </td>
+                    </tr>
+                  </tbody>
+                  <tfoot>
+                    <tr className="border-t-2 border-slate-900 font-bold text-slate-900">
+                      <td className="pt-2 uppercase">Total Settled</td>
+                      <td className="pt-2 text-right text-sm">
+                        ₹{activeReceipt.amount.toLocaleString("en-IN")}
+                      </td>
+                    </tr>
+                  </tfoot>
+                </table>
+              </div>
 
               {/* Footer Stamp */}
               <div className="pt-3 border-t border-slate-200 flex items-center justify-between text-[11px]">
@@ -1060,7 +1062,7 @@ export default function FeesManagementPage() {
       {/* MODAL: Fee Structure Master Catalog in Indian Rupee (₹) */}
       {isStructureModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-xs">
-          <div className="bg-white rounded-2xl shadow-xl border border-slate-200/80 max-w-lg w-full overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl shadow-xl border border-slate-200/80 max-w-lg w-full animate-in fade-in zoom-in-95 duration-200">
             <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <Sliders className="w-5 h-5 text-indigo-600" />

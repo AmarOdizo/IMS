@@ -14,7 +14,6 @@ import {
   Clock,
   UserX,
   CreditCard,
-  DollarSign,
   Phone,
   ArrowRight,
   ShieldAlert,
@@ -1177,7 +1176,7 @@ export default function AccountantPendingDuesPage() {
       {/* Interactive Collect Fee Modal */}
       {collectModalStudent && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border border-slate-200 w-full max-w-lg p-6 shadow-2xl animate-in zoom-in-95 duration-150 font-sans text-xs">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-200 w-full max-w-lg p-6 shadow-2xl animate-in zoom-in-95 duration-150 font-sans text-xs">
             <div className="flex items-center justify-between border-b border-slate-200 pb-3 mb-4">
               <div className="flex items-center gap-2">
                 <div className="p-2 bg-emerald-50 text-emerald-700 rounded-lg">
@@ -1301,7 +1300,7 @@ export default function AccountantPendingDuesPage() {
       {/* Bulk SMS Reminder Modal */}
       {isBulkSmsModalOpen && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border border-slate-200 w-full max-w-lg p-6 shadow-2xl animate-in zoom-in-95 duration-150 font-sans text-xs">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-200 w-full max-w-lg p-6 shadow-2xl animate-in zoom-in-95 duration-150 font-sans text-xs">
             <div className="flex items-center justify-between border-b border-slate-200 pb-3 mb-4">
               <div className="flex items-center gap-2">
                 <div className="p-2 bg-slate-100 text-[#3D405B] rounded-lg">
@@ -1430,38 +1429,40 @@ export default function AccountantPendingDuesPage() {
                   Under Regulation §14.2 of Academic Statutes, the following candidates are withheld from the upcoming End-Semester Examination Hall Ticket issuance due to non-clearance of institutional fee dues.
                 </div>
 
-                <table className="w-full text-left text-xs border border-slate-200 bg-white">
-                  <thead>
-                    <tr className="bg-slate-100 text-slate-700 font-bold border-b border-slate-200">
-                      <th className="p-2">#</th>
-                      <th className="p-2">Roll No</th>
-                      <th className="p-2">Student Name</th>
-                      <th className="p-2">Course / Term</th>
-                      <th className="p-2 text-right">Overdue (₹)</th>
-                      <th className="p-2 text-center">Status</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-100 font-sans">
-                    {defaulters
-                      .filter((d) => d.holdStatus === "Exam Hall Ticket Withheld")
-                      .map((d, index) => (
-                        <tr key={d.id}>
-                          <td className="p-2 text-slate-500">{index + 1}</td>
-                          <td className="p-2 font-mono font-bold text-slate-800">{d.rollNo}</td>
-                          <td className="p-2 font-semibold text-slate-800">{d.name}</td>
-                          <td className="p-2 text-slate-600">{d.course}</td>
-                          <td className="p-2 text-right font-bold text-rose-700">
-                            ₹{d.pendingDue.toLocaleString("en-IN")}
-                          </td>
-                          <td className="p-2 text-center">
-                            <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-100 text-rose-800">
-                              BARRED
-                            </span>
-                          </td>
-                        </tr>
-                      ))}
-                  </tbody>
-                </table>
+                <div className="overflow-x-auto w-full">
+                  <table className="w-full text-left text-xs border border-slate-200 bg-white min-w-[560px]">
+                    <thead>
+                      <tr className="bg-slate-100 text-slate-700 font-bold border-b border-slate-200">
+                        <th className="p-2">#</th>
+                        <th className="p-2">Roll No</th>
+                        <th className="p-2">Student Name</th>
+                        <th className="p-2">Course / Term</th>
+                        <th className="p-2 text-right">Overdue (₹)</th>
+                        <th className="p-2 text-center">Status</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-slate-100 font-sans">
+                      {defaulters
+                        .filter((d) => d.holdStatus === "Exam Hall Ticket Withheld")
+                        .map((d, index) => (
+                          <tr key={d.id}>
+                            <td className="p-2 text-slate-500">{index + 1}</td>
+                            <td className="p-2 font-mono font-bold text-slate-800">{d.rollNo}</td>
+                            <td className="p-2 font-semibold text-slate-800">{d.name}</td>
+                            <td className="p-2 text-slate-600">{d.course}</td>
+                            <td className="p-2 text-right font-bold text-rose-700">
+                              ₹{d.pendingDue.toLocaleString("en-IN")}
+                            </td>
+                            <td className="p-2 text-center">
+                              <span className="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-100 text-rose-800">
+                                BARRED
+                              </span>
+                            </td>
+                          </tr>
+                        ))}
+                    </tbody>
+                  </table>
+                </div>
 
                 <div className="flex justify-between items-center pt-5 mt-4 text-[11px] text-slate-500 border-t border-slate-200">
                   <div className="text-center">
@@ -1500,7 +1501,7 @@ export default function AccountantPendingDuesPage() {
       {/* Student Arrear Dossier Detail Modal */}
       {dossierStudent && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border border-slate-200 w-full max-w-lg p-6 shadow-2xl animate-in zoom-in-95 duration-150 font-sans text-xs">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-200 w-full max-w-lg p-6 shadow-2xl animate-in zoom-in-95 duration-150 font-sans text-xs">
             <div className="flex items-center justify-between border-b border-slate-200 pb-3 mb-4">
               <div className="flex items-center gap-2">
                 <div className="p-2 bg-slate-100 text-[#3D405B] rounded-lg">

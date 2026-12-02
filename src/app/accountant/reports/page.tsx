@@ -24,7 +24,7 @@ import {
   AlertCircle,
   CreditCard,
   Banknote,
-  DollarSign,
+  IndianRupee,
   PieChart,
   Sparkles,
   Check,
@@ -385,7 +385,7 @@ export default function AccountantReportsPage() {
             </span>
           </div>
           <div className="p-3 bg-slate-100 text-[#3D405B] rounded-xl border border-slate-200">
-            <DollarSign className="w-6 h-6" />
+            <IndianRupee className="w-6 h-6" />
           </div>
         </div>
 
@@ -893,8 +893,8 @@ export default function AccountantReportsPage() {
                   <h5 className="font-bold text-[#3D405B] uppercase text-[11px] mb-2">
                     Audited Particulars Sample:
                   </h5>
-                  <div className="rounded-xl border border-slate-200 overflow-hidden">
-                    <table className="w-full text-left text-xs">
+                  <div className="rounded-xl border border-slate-200 overflow-x-auto w-full">
+                    <table className="w-full text-left text-xs min-w-[520px]">
                       <thead className="bg-slate-50 text-slate-600 font-bold border-b border-slate-200 text-[11px]">
                         <tr>
                           <th className="p-2.5">Identifier</th>
@@ -995,30 +995,32 @@ export default function AccountantReportsPage() {
                   Certified summary of all 7 financial schedules for {fiscalYear}. All receipts have been audited against bank clearing logs, cashier till closing manifests, and scholarship disbursements.
                 </div>
 
-                <table className="w-full text-left text-xs bg-white border border-slate-200 rounded-lg overflow-hidden">
-                  <thead>
-                    <tr className="bg-slate-100 text-slate-700 font-bold border-b border-slate-200">
-                      <th className="p-2">Code</th>
-                      <th className="p-2">Schedule Particulars</th>
-                      <th className="p-2">Frequency</th>
-                      <th className="p-2 text-right">Cumulative Volume (₹)</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-slate-100">
-                    {reports.map((r) => (
-                      <tr key={r.id}>
-                        <td className="p-2 font-mono font-bold text-slate-800">{r.code}</td>
-                        <td className="p-2 text-slate-800">{r.title}</td>
-                        <td className="p-2 text-slate-500">{r.frequency}</td>
-                        <td className="p-2 text-right font-bold text-[#3D405B]">{r.totalVolume}</td>
+                <div className="overflow-x-auto w-full rounded-lg border border-slate-200">
+                  <table className="w-full text-left text-xs bg-white min-w-[520px]">
+                    <thead>
+                      <tr className="bg-slate-100 text-slate-700 font-bold border-b border-slate-200">
+                        <th className="p-2">Code</th>
+                        <th className="p-2">Schedule Particulars</th>
+                        <th className="p-2">Frequency</th>
+                        <th className="p-2 text-right">Cumulative Volume (₹)</th>
                       </tr>
-                    ))}
-                    <tr className="bg-slate-50 font-bold border-t border-slate-300">
-                      <td colSpan={3} className="p-2 text-slate-800">Aggregate Gross Realized:</td>
-                      <td className="p-2 text-right text-emerald-700 text-sm">₹26,12,80,000.00</td>
-                    </tr>
-                  </tbody>
-                </table>
+                    </thead>
+                    <tbody className="divide-y divide-slate-100">
+                      {reports.map((r) => (
+                        <tr key={r.id}>
+                          <td className="p-2 font-mono font-bold text-slate-800">{r.code}</td>
+                          <td className="p-2 text-slate-800">{r.title}</td>
+                          <td className="p-2 text-slate-500">{r.frequency}</td>
+                          <td className="p-2 text-right font-bold text-[#3D405B]">{r.totalVolume}</td>
+                        </tr>
+                      ))}
+                      <tr className="bg-slate-50 font-bold border-t border-slate-300">
+                        <td colSpan={3} className="p-2 text-slate-800">Aggregate Gross Realized:</td>
+                        <td className="p-2 text-right text-emerald-700 text-sm">₹26,12,80,000.00</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
 
                 <div className="flex justify-between items-center pt-4 mt-3 text-[11px] text-slate-500 border-t border-slate-200">
                   <div className="text-center">
@@ -1061,7 +1063,7 @@ export default function AccountantReportsPage() {
       {/* Modal 3: Lock Day-End Cashbook */}
       {isCashbookLockModalOpen && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border border-slate-200 w-full max-w-md p-6 shadow-2xl animate-in zoom-in-95 duration-150 text-xs">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-200 w-full max-w-md p-6 shadow-2xl animate-in zoom-in-95 duration-150 text-xs">
             <div className="flex items-center justify-between border-b border-slate-200 pb-3 mb-4">
               <div className="flex items-center gap-2">
                 <div className="p-2 bg-slate-100 text-[#3D405B] rounded-lg">

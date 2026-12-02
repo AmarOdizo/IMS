@@ -738,54 +738,56 @@ export default function StudentDashboardPage() {
                     <span>Total Courses: 05</span>
                   </div>
 
-                  <table className="w-full text-left text-[11px] border-collapse border border-slate-800">
-                    <thead className="bg-slate-100 text-slate-900 font-bold border-b border-slate-800">
-                      <tr className="divide-x divide-slate-800 text-[10px]">
-                        <th className="p-1.5 w-10 text-center">S.No</th>
-                        <th className="p-1.5 w-20">Code</th>
-                        <th className="p-1.5">Subject / Course Title</th>
-                        <th className="p-1.5 w-28 text-center">Date</th>
-                        <th className="p-1.5 w-36 text-center">Timing</th>
-                      </tr>
-                    </thead>
-                    <tbody className="divide-y divide-slate-800">
-                      <tr className="divide-x divide-slate-800">
-                        <td className="p-1.5 text-center font-mono">1</td>
-                        <td className="p-1.5 font-mono font-bold text-slate-900">CS-401</td>
-                        <td className="p-1.5 font-medium">Database Management Systems</td>
-                        <td className="p-1.5 font-mono text-center">15-Apr-2025</td>
-                        <td className="p-1.5 text-[10px] text-center">09:30 AM – 12:30 PM</td>
-                      </tr>
-                      <tr className="divide-x divide-slate-800 bg-slate-50/40">
-                        <td className="p-1.5 text-center font-mono">2</td>
-                        <td className="p-1.5 font-mono font-bold text-slate-900">CS-402</td>
-                        <td className="p-1.5 font-medium">Operating Systems</td>
-                        <td className="p-1.5 font-mono text-center">17-Apr-2025</td>
-                        <td className="p-1.5 text-[10px] text-center">09:30 AM – 12:30 PM</td>
-                      </tr>
-                      <tr className="divide-x divide-slate-800">
-                        <td className="p-1.5 text-center font-mono">3</td>
-                        <td className="p-1.5 font-mono font-bold text-slate-900">CS-403</td>
-                        <td className="p-1.5 font-medium">Design &amp; Analysis of Algorithms</td>
-                        <td className="p-1.5 font-mono text-center">21-Apr-2025</td>
-                        <td className="p-1.5 text-[10px] text-center">02:00 PM – 05:00 PM</td>
-                      </tr>
-                      <tr className="divide-x divide-slate-800 bg-slate-50/40">
-                        <td className="p-1.5 text-center font-mono">4</td>
-                        <td className="p-1.5 font-mono font-bold text-slate-900">CS-404</td>
-                        <td className="p-1.5 font-medium">Automata &amp; Formal Languages</td>
-                        <td className="p-1.5 font-mono text-center">24-Apr-2025</td>
-                        <td className="p-1.5 text-[10px] text-center">09:30 AM – 12:30 PM</td>
-                      </tr>
-                      <tr className="divide-x divide-slate-800">
-                        <td className="p-1.5 text-center font-mono">5</td>
-                        <td className="p-1.5 font-mono font-bold text-slate-900">CS-405L</td>
-                        <td className="p-1.5 font-medium">Systems Engineering Laboratory (Practical)</td>
-                        <td className="p-1.5 font-mono text-center">27-Apr-2025</td>
-                        <td className="p-1.5 text-[10px] text-center">09:30 AM – 12:30 PM</td>
-                      </tr>
-                    </tbody>
-                  </table>
+                  <div className="overflow-x-auto w-full">
+                    <table className="w-full text-left text-[11px] border-collapse border border-slate-800 min-w-[480px]">
+                      <thead className="bg-slate-100 text-slate-900 font-bold border-b border-slate-800">
+                        <tr className="divide-x divide-slate-800 text-[10px]">
+                          <th className="p-1.5 w-10 text-center">S.No</th>
+                          <th className="p-1.5 w-20">Code</th>
+                          <th className="p-1.5">Subject / Course Title</th>
+                          <th className="p-1.5 w-28 text-center">Date</th>
+                          <th className="p-1.5 w-36 text-center">Timing</th>
+                        </tr>
+                      </thead>
+                      <tbody className="divide-y divide-slate-800">
+                        <tr className="divide-x divide-slate-800">
+                          <td className="p-1.5 text-center font-mono">1</td>
+                          <td className="p-1.5 font-mono font-bold text-slate-900">CS-401</td>
+                          <td className="p-1.5 font-medium">Database Management Systems</td>
+                          <td className="p-1.5 font-mono text-center">15-Apr-2025</td>
+                          <td className="p-1.5 text-[10px] text-center">09:30 AM – 12:30 PM</td>
+                        </tr>
+                        <tr className="divide-x divide-slate-800 bg-slate-50/40">
+                          <td className="p-1.5 text-center font-mono">2</td>
+                          <td className="p-1.5 font-mono font-bold text-slate-900">CS-402</td>
+                          <td className="p-1.5 font-medium">Operating Systems</td>
+                          <td className="p-1.5 font-mono text-center">17-Apr-2025</td>
+                          <td className="p-1.5 text-[10px] text-center">09:30 AM – 12:30 PM</td>
+                        </tr>
+                        <tr className="divide-x divide-slate-800">
+                          <td className="p-1.5 text-center font-mono">3</td>
+                          <td className="p-1.5 font-mono font-bold text-slate-900">CS-403</td>
+                          <td className="p-1.5 font-medium">Design &amp; Analysis of Algorithms</td>
+                          <td className="p-1.5 font-mono text-center">21-Apr-2025</td>
+                          <td className="p-1.5 text-[10px] text-center">02:00 PM – 05:00 PM</td>
+                        </tr>
+                        <tr className="divide-x divide-slate-800 bg-slate-50/40">
+                          <td className="p-1.5 text-center font-mono">4</td>
+                          <td className="p-1.5 font-mono font-bold text-slate-900">CS-404</td>
+                          <td className="p-1.5 font-medium">Automata &amp; Formal Languages</td>
+                          <td className="p-1.5 font-mono text-center">24-Apr-2025</td>
+                          <td className="p-1.5 text-[10px] text-center">09:30 AM – 12:30 PM</td>
+                        </tr>
+                        <tr className="divide-x divide-slate-800">
+                          <td className="p-1.5 text-center font-mono">5</td>
+                          <td className="p-1.5 font-mono font-bold text-slate-900">CS-405L</td>
+                          <td className="p-1.5 font-medium">Systems Engineering Laboratory (Practical)</td>
+                          <td className="p-1.5 font-mono text-center">27-Apr-2025</td>
+                          <td className="p-1.5 text-[10px] text-center">09:30 AM – 12:30 PM</td>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
                 </div>
 
                 {/* 4. MANDATORY CANDIDATE INSTRUCTIONS */}
@@ -900,7 +902,7 @@ export default function StudentDashboardPage() {
       {/* MODAL 2: Fee Payment Advice Modal */}
       {showPaymentModal && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/40 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white w-full max-w-md rounded-2xl border border-slate-200 shadow-2xl p-6 relative animate-in fade-in zoom-in-95 duration-150">
+          <div className="max-h-[90vh] overflow-y-auto bg-white w-full max-w-md rounded-2xl border border-slate-200 shadow-2xl p-6 relative animate-in fade-in zoom-in-95 duration-150">
             <div className="flex items-center justify-between pb-3 border-b border-slate-100">
               <div className="flex items-center gap-2">
                 <CreditCard className="w-5 h-5 text-violet-600" />

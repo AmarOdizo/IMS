@@ -1788,8 +1788,8 @@ export default function CoursesPage() {
       {/* Add Course Modal */}
       {isAddCourseModalOpen && (
         <div className="fixed inset-0 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4 z-50 animate-in fade-in">
-          <div className="bg-white max-w-lg w-full rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
-            <div className="p-4.5 bg-[#3D405B] text-white flex items-center justify-between">
+          <div className="max-h-[90vh] overflow-y-auto bg-white max-w-lg w-full rounded-2xl shadow-2xl border border-slate-200">
+            <div className="p-4 sm:p-5 bg-[#3D405B] text-white flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <BookOpen className="w-5 h-5 text-indigo-200" />
                 <h3 className="font-bold text-sm">
@@ -1933,7 +1933,7 @@ export default function CoursesPage() {
       {/* View Course Details Modal */}
       {isViewCourseModalOpen && viewingCourse && (
         <div className="fixed inset-0 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4 z-50 animate-in fade-in">
-          <div className="bg-white max-w-xl w-full rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
+          <div className="max-h-[90vh] overflow-y-auto bg-white max-w-xl w-full rounded-2xl shadow-2xl border border-slate-200">
             <div className="p-4 bg-[#3D405B] text-white flex items-center justify-between">
               <div className="flex items-center gap-2.5">
                 <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center">
@@ -2115,7 +2115,7 @@ export default function CoursesPage() {
       {/* Edit Course Modal */}
       {isEditCourseModalOpen && editingCourse && (
         <div className="fixed inset-0 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4 z-50 animate-in fade-in">
-          <div className="bg-white max-w-lg w-full rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
+          <div className="max-h-[90vh] overflow-y-auto bg-white max-w-lg w-full rounded-2xl shadow-2xl border border-slate-200">
             <div className="p-4 bg-[#3D405B] text-white flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <Edit className="w-5 h-5 text-indigo-200" />

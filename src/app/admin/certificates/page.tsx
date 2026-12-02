@@ -866,7 +866,7 @@ export default function CertificatesPage() {
       {/* MODAL: Issue New Certificate */}
       {isIssueModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-xs">
-          <div className="bg-white rounded-2xl shadow-xl border border-slate-200/80 max-w-xl w-full overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl shadow-xl border border-slate-200/80 max-w-xl w-full animate-in fade-in zoom-in-95 duration-200">
             <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between bg-slate-50/70">
               <div className="flex items-center gap-2">
                 <Award className="w-5 h-5 text-indigo-600" />
@@ -982,7 +982,7 @@ export default function CertificatesPage() {
       {/* MODAL: Revocation Confirmation */}
       {isRevokeModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-xs">
-          <div className="bg-white rounded-2xl shadow-xl border border-rose-200 max-w-md w-full overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl shadow-xl border border-rose-200 max-w-md w-full animate-in fade-in zoom-in-95 duration-200">
             <div className="px-6 py-4 border-b border-rose-100 flex items-center justify-between bg-rose-50/70">
               <div className="flex items-center gap-2 text-rose-700">
                 <AlertTriangle className="w-5 h-5 shrink-0" />

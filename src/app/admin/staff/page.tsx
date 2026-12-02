@@ -379,7 +379,7 @@ export default function StaffDirectoryPage() {
         {/* LEFT COLUMN: Staff Directory Ledger (Col 8) */}
         <div className="xl:col-span-8 space-y-4">
           {/* Filter Console & Search Bar */}
-          <div className="bg-white p-4.5 rounded-2xl border border-slate-200/80 shadow-xs space-y-3">
+          <div className="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200/80 shadow-xs space-y-3">
             <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pb-3 border-b border-slate-100">
               <div className="relative flex-1 w-full">
                 <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
@@ -775,8 +775,8 @@ export default function StaffDirectoryPage() {
       {/* 4. Onboard Faculty Modal */}
       {showOnboardModal && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs animate-in fade-in">
-          <div className="w-full max-w-lg bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
-            <div className="p-4.5 bg-[#3D405B] text-white flex items-center justify-between">
+          <div className="max-h-[90vh] overflow-y-auto w-full max-w-lg bg-white rounded-2xl shadow-2xl border border-slate-200">
+            <div className="p-4 sm:p-5 bg-[#3D405B] text-white flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <UserPlus className="w-5 h-5 text-indigo-200" />
                 <h3 className="font-bold text-sm">

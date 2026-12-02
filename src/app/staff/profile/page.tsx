@@ -1195,7 +1195,7 @@ export default function StaffProfilePage() {
       {/* MODAL: Request Profile Update */}
       {isUpdateModalOpen && (
         <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white w-full max-w-lg rounded-2xl border border-slate-200 shadow-2xl p-6 relative">
+          <div className="max-h-[90vh] overflow-y-auto bg-white w-full max-w-lg rounded-2xl border border-slate-200 shadow-2xl p-6 relative">
             <div className="flex items-center justify-between pb-3 border-b border-slate-100">
               <div className="flex items-center gap-2">
                 <Edit3 className="h-5 w-5 text-indigo-600" />

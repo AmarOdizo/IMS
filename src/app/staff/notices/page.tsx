@@ -672,7 +672,7 @@ export default function StaffNoticesPage() {
       {/* Notice Detail Modal */}
       {selectedNoticeForModal && (
         <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4 animate-in fade-in duration-200">
-          <div className="bg-white rounded-2xl w-full max-w-xl shadow-2xl p-6 sm:p-7 border border-slate-200 space-y-4">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl w-full max-w-xl shadow-2xl p-6 sm:p-7 border border-slate-200 space-y-4">
             <div className="flex items-start justify-between pb-3 border-b border-slate-100">
               <div>
                 <span

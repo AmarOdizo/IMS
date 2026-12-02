@@ -984,8 +984,8 @@ export default function StaffBatchesPage() {
                 </div>
 
                 {/* Table */}
-                <div className="border border-slate-200 rounded-xl overflow-hidden max-h-[340px] overflow-y-auto">
-                  <table className="w-full text-left text-xs">
+                <div className="border border-slate-200 rounded-xl overflow-x-auto max-h-[340px] overflow-y-auto w-full">
+                  <table className="w-full text-left text-xs min-w-[480px]">
                     <thead className="bg-slate-50 text-slate-500 font-bold text-[11px] uppercase tracking-wider border-b border-slate-200 sticky top-0">
                       <tr>
                         <th className="py-2.5 px-3">Student</th>
@@ -1708,7 +1708,7 @@ export default function StaffBatchesPage() {
       {/* Batch Announcement Modal */}
       {showAnnouncementModal && (
         <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4 animate-in fade-in duration-200">
-          <div className="bg-white rounded-2xl w-full max-w-lg shadow-2xl p-6 sm:p-7 border border-slate-200 space-y-4">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl w-full max-w-lg shadow-2xl p-6 sm:p-7 border border-slate-200 space-y-4">
             <div className="flex items-start justify-between pb-3 border-b border-slate-100">
               <div>
                 <h3 className="text-lg font-bold text-[#3D405B]">Publish Batch Announcement</h3>

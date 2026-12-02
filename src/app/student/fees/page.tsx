@@ -613,32 +613,34 @@ export default function StudentFeesPage() {
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500 block mb-1.5">
                 Particulars Breakdown
               </span>
-              <table className="w-full text-left text-xs">
-                <thead>
-                  <tr className="border-b border-slate-200 text-slate-400 text-[10px] uppercase">
-                    <th className="pb-1 font-semibold">Fee Particulars</th>
-                    <th className="pb-1 text-right font-semibold">Amount</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100">
-                  {currentVoucher.items.map((it) => (
-                    <tr key={it.head}>
-                      <td className="py-1.5 text-slate-700">{it.head}</td>
-                      <td className="py-1.5 text-right font-mono font-semibold text-slate-900">
-                        {it.amount}
+              <div className="overflow-x-auto w-full">
+                <table className="w-full text-left text-xs">
+                  <thead>
+                    <tr className="border-b border-slate-200 text-slate-400 text-[10px] uppercase">
+                      <th className="pb-1 font-semibold">Fee Particulars</th>
+                      <th className="pb-1 text-right font-semibold">Amount</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100">
+                    {currentVoucher.items.map((it) => (
+                      <tr key={it.head}>
+                        <td className="py-1.5 text-slate-700">{it.head}</td>
+                        <td className="py-1.5 text-right font-mono font-semibold text-slate-900">
+                          {it.amount}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                  <tfoot>
+                    <tr className="border-t-2 border-slate-300 font-bold text-xs">
+                      <td className="py-2 text-[#3D405B] uppercase">Total Paid</td>
+                      <td className="py-2 text-right font-mono text-sm text-[#355C7D]">
+                        {currentVoucher.subtotal}
                       </td>
                     </tr>
-                  ))}
-                </tbody>
-                <tfoot>
-                  <tr className="border-t-2 border-slate-300 font-bold text-xs">
-                    <td className="py-2 text-[#3D405B] uppercase">Total Paid</td>
-                    <td className="py-2 text-right font-mono text-sm text-[#355C7D]">
-                      {currentVoucher.subtotal}
-                    </td>
-                  </tr>
-                </tfoot>
-              </table>
+                  </tfoot>
+                </table>
+              </div>
             </div>
 
             {/* Payment Mode */}
@@ -683,7 +685,7 @@ export default function StudentFeesPage() {
       {/* MODAL 1: Pay Due Fee Modal */}
       {showPayModal && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border border-slate-300 shadow-2xl max-w-md w-full p-6 animate-in fade-in zoom-in-95 duration-150">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-300 shadow-2xl max-w-md w-full p-6 animate-in fade-in zoom-in-95 duration-150">
             <div className="flex items-center justify-between pb-3.5 border-b border-slate-200">
               <div className="flex items-center gap-2">
                 <CreditCard className="w-5 h-5 text-[#355C7D]" />
@@ -826,7 +828,7 @@ export default function StudentFeesPage() {
       {/* MODAL 2: Fee Discrepancy Query Modal */}
       {showQueryModal && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl border border-slate-300 shadow-2xl max-w-md w-full p-6 animate-in fade-in zoom-in-95 duration-150">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-300 shadow-2xl max-w-md w-full p-6 animate-in fade-in zoom-in-95 duration-150">
             <div className="flex items-center justify-between pb-3.5 border-b border-slate-200">
               <div className="flex items-center gap-2">
                 <HelpCircle className="w-5 h-5 text-[#355C7D]" />

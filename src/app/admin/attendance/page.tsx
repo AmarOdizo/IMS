@@ -1075,7 +1075,7 @@ export default function AttendancePage() {
       {/* De-bar Notice Modal */}
       {debarCandidate && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-xs">
-          <div className="bg-white rounded-2xl shadow-xl border border-slate-200/80 max-w-lg w-full overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl shadow-xl border border-slate-200/80 max-w-lg w-full animate-in fade-in zoom-in-95 duration-200">
             <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between bg-rose-50/50">
               <div className="flex items-center gap-2 text-rose-700">
                 <AlertTriangle className="w-5 h-5 shrink-0" />
@@ -1150,7 +1150,7 @@ export default function AttendancePage() {
       {/* Biometric Turnstile Sync Modal */}
       {isBiometricSyncOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-xs">
-          <div className="bg-white rounded-2xl shadow-xl border border-slate-200/80 max-w-md w-full overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl shadow-xl border border-slate-200/80 max-w-md w-full animate-in fade-in zoom-in-95 duration-200">
             <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <Fingerprint className="w-5 h-5 text-indigo-600" />
@@ -1209,7 +1209,7 @@ export default function AttendancePage() {
       {/* Export Sheet Modal */}
       {isExportModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-xs">
-          <div className="bg-white rounded-2xl shadow-xl border border-slate-200/80 max-w-md w-full overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl shadow-xl border border-slate-200/80 max-w-md w-full animate-in fade-in zoom-in-95 duration-200">
             <div className="px-6 py-4 border-b border-slate-100 flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <FileSpreadsheet className="w-5 h-5 text-emerald-600" />

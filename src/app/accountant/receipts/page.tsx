@@ -866,8 +866,8 @@ export default function AccountantFeeReceiptsPage() {
               <div className="text-[10px] uppercase font-bold text-amber-800 font-mono tracking-wider">
                 Itemized Fee Head Assessment &amp; Realization
               </div>
-              <div className="rounded-xl border border-slate-200 overflow-hidden">
-                <table className="w-full text-xs">
+              <div className="rounded-xl border border-slate-200 overflow-x-auto w-full">
+                <table className="w-full text-xs min-w-[540px]">
                   <thead>
                     <tr className="bg-slate-50 text-left font-mono text-[10px] uppercase text-slate-600 border-b border-slate-200">
                       <th className="p-2.5 w-10 text-center">#</th>
@@ -1082,7 +1082,7 @@ export default function AccountantFeeReceiptsPage() {
       {/* Verify Hash Modal */}
       {isVerifyHashModalOpen && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/50 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
-          <div className="bg-white max-w-lg w-full rounded-2xl border border-slate-200 shadow-2xl p-5 sm:p-6 flex flex-col gap-4 animate-in fade-in zoom-in-95 duration-150">
+          <div className="max-h-[90vh] overflow-y-auto bg-white max-w-lg w-full rounded-2xl border border-slate-200 shadow-2xl p-5 sm:p-6 flex flex-col gap-4 animate-in fade-in zoom-in-95 duration-150">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2.5">
                 <div className="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold">
@@ -1169,7 +1169,7 @@ export default function AccountantFeeReceiptsPage() {
       {/* Batch Print Modal */}
       {isBatchPrintModalOpen && (
         <div className="fixed inset-0 z-50 bg-[#3D405B]/50 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
-          <div className="bg-white max-w-md w-full rounded-2xl border border-slate-200 shadow-2xl p-5 sm:p-6 flex flex-col gap-4 animate-in fade-in zoom-in-95 duration-150">
+          <div className="max-h-[90vh] overflow-y-auto bg-white max-w-md w-full rounded-2xl border border-slate-200 shadow-2xl p-5 sm:p-6 flex flex-col gap-4 animate-in fade-in zoom-in-95 duration-150">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2.5">
                 <div className="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold">

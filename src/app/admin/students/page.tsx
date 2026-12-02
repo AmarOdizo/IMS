@@ -320,7 +320,7 @@ export default function StudentsDirectoryPage() {
       </div>
 
       {/* 2. Advanced Multi-Filter Query Matrix */}
-      <div className="bg-white p-4 sm:p-4.5 rounded-2xl border border-slate-200/80 shadow-xs">
+      <div className="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200/80 shadow-xs">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-3 items-end">
           {/* Search Input */}
           <div className="lg:col-span-4 flex flex-col gap-1.5">
@@ -803,7 +803,7 @@ export default function StudentsDirectoryPage() {
       {showEnrollModal && (
         <div className="fixed inset-0 z-50 overflow-y-auto flex items-center justify-center p-4 bg-slate-900/50 backdrop-blur-xs animate-in fade-in">
           <div className="w-full max-w-xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
-            <div className="p-4.5 bg-[#3D405B] text-white flex items-center justify-between">
+            <div className="p-4 sm:p-5 bg-[#3D405B] text-white flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <UserPlus className="w-5 h-5 text-indigo-200" />
                 <h3 className="font-bold text-sm">

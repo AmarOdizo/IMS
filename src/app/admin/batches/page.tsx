@@ -416,7 +416,7 @@ export default function AdminBatchesPage() {
       </div>
 
       {/* 3. Search & Filter Bar */}
-      <div className="bg-white p-4.5 rounded-2xl border border-slate-200/80 shadow-xs flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3">
+      <div className="bg-white p-4 sm:p-5 rounded-2xl border border-slate-200/80 shadow-xs flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-3">
         <div className="flex-1 relative">
           <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
           <input
@@ -721,8 +721,8 @@ export default function AdminBatchesPage() {
                     {activeBatchDrawer.enrolled} Total Records
                   </span>
                 </div>
-                <div className="border border-slate-200 rounded-xl overflow-hidden">
-                  <table className="w-full text-left text-xs">
+                <div className="border border-slate-200 rounded-xl overflow-x-auto w-full">
+                  <table className="w-full text-left text-xs min-w-[460px]">
                     <thead className="bg-slate-50 text-slate-500 font-semibold border-b border-slate-100">
                       <tr>
                         <th className="p-2.5">Roll No</th>
@@ -787,7 +787,7 @@ export default function AdminBatchesPage() {
       {/* 7. MODAL: + CREATE NEW BATCH */}
       {isCreateModalOpen && (
         <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4 animate-in fade-in">
-          <div className="bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-lg w-full p-6 space-y-4">
+          <div className="max-h-[90vh] overflow-y-auto bg-white rounded-2xl border border-slate-200 shadow-2xl max-w-lg w-full p-6 space-y-4">
             <div className="flex items-center justify-between border-b border-slate-100 pb-3">
               <div className="flex items-center gap-2">
                 <Users className="w-5 h-5 text-indigo-600" />

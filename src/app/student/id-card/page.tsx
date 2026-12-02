@@ -853,7 +853,7 @@ export default function StudentIdCardPage() {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative max-w-sm w-full scale-105 transition-all flex flex-col items-center"
+            className="max-h-[90vh] overflow-y-auto relative max-w-sm w-full transition-all flex flex-col items-center p-2"
           >
             <div className="w-full flex items-center justify-between text-white pb-3 px-1">
               <span className="text-xs font-bold uppercase tracking-wider">
