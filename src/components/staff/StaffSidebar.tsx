@@ -138,12 +138,6 @@ export default function StaffSidebar({
           <LogOut className="w-3.5 h-3.5" />
           <span>Sign Out / Lock</span>
         </Link>
-
-        {/* Compliance Seal */}
-        <div className="flex items-center justify-between text-[10px] text-slate-400 border-t border-slate-100 pt-2 px-1">
-          <span>APEX-IMS CORE</span>
-          <span>ISO-27001</span>
-        </div>
       </div>
     </aside>
     </>

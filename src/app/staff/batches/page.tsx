@@ -376,20 +376,9 @@ export default function StaffBatchesPage() {
       {/* Header Banner */}
       <div className="bg-white rounded-2xl p-5 md:p-6 border border-slate-200/80 shadow-xs relative overflow-hidden">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="space-y-1.5">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-blue-50 text-[#355C7D] text-xs font-semibold rounded-full border border-blue-200/60">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#355C7D]"></span>
-                Prof. Rajesh Sharma &bull; EMP-CS-2018-842
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-50 text-emerald-700 text-xs font-semibold rounded-full border border-emerald-200/60">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span>
-                Even Semester 2024–25 &bull; Active Instruction
-              </span>
-            </div>
-
-            <h1 className="text-2xl md:text-3xl font-bold text-[#3D405B] tracking-tight">
-              My Assigned Batches &amp; Cohorts
+          <div>
+            <h1 className="text-xl md:text-2xl font-bold text-[#3D405B] tracking-tight">
+              My Assigned Batches
             </h1>
           </div>
 

@@ -353,7 +353,7 @@ export default function AttendancePage() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <div className="flex items-center gap-2">
-              <h1 className="text-2xl font-bold tracking-tight text-slate-900">Attendance Register</h1>
+              <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">Attendance Register</h1>
               <span
                 className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold ${
                   isLocked
@@ -362,12 +362,9 @@ export default function AttendancePage() {
                 }`}
               >
                 <span className={`w-1.5 h-1.5 rounded-full ${isLocked ? "bg-rose-500" : "bg-emerald-500 animate-pulse"}`} />
-                {isLocked ? "Locked & Synced" : "Live Session Active"}
+                {isLocked ? "Locked" : "Live"}
               </span>
             </div>
-            <p className="text-sm text-slate-500 mt-1">
-              Real-time candidate census, biometric check-in sync, and automated statutory shortage tracking.
-            </p>
           </div>
 
           <div className="flex items-center gap-2.5 flex-wrap">
@@ -872,21 +869,6 @@ export default function AttendancePage() {
               </div>
             </div>
 
-            {/* Institutional Compliance Card */}
-            <div className="bg-white rounded-2xl border border-slate-200/80 shadow-xs p-5 flex items-start gap-3.5">
-              <div className="w-9 h-9 rounded-xl bg-indigo-50 flex items-center justify-center text-indigo-600 shrink-0">
-                <Info className="w-5 h-5" />
-              </div>
-              <div className="text-xs text-slate-600 space-y-1">
-                <div className="font-semibold text-slate-900 text-sm">
-                  Statutory Academic Audit Compliance
-                </div>
-                <p className="leading-relaxed">
-                  Attendance logs are cryptographically sealed into the academic audit record upon register lock.
-                  Parents of absentees receive real-time SMS alerts via Apex Cloud Gateway.
-                </p>
-              </div>
-            </div>
           </div>
 
           {/* RIGHT 4-COLS: Shortage Radar, Heatmap & Analytics */}

@@ -279,16 +279,9 @@ export default function StaffExamsPage() {
       {/* Header Banner */}
       <div className="bg-white rounded-2xl p-5 md:p-6 border border-slate-200/80 shadow-xs relative overflow-hidden">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-          <div className="space-y-1.5">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-50 text-emerald-700 text-xs font-semibold rounded-full border border-emerald-200/60">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 animate-pulse"></span>
-                Continuous Internal Assessment &bull; Even Semester 2024–25
-              </span>
-            </div>
-
-            <h1 className="text-2xl md:text-3xl font-bold text-[#3D405B] tracking-tight">
-              Marks Entry &amp; Examination Evaluation
+          <div>
+            <h1 className="text-xl md:text-2xl font-bold text-[#3D405B] tracking-tight">
+              Marks Entry &amp; Evaluation
             </h1>
           </div>
 

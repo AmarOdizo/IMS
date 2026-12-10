@@ -132,31 +132,10 @@ export default function AccountantProfilePage() {
       {/* Header Context Ribbon */}
       <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm mb-5">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
-          <div className="flex flex-col">
-            <div className="flex items-center gap-1.5 text-xs text-slate-500 mb-1.5 font-medium">
-              <Link href="/accountant" className="hover:text-[#3D405B] transition-colors">
-                Bursar Portal
-              </Link>
-              <span>/</span>
-              <span>Staff Directory</span>
-              <span>/</span>
-              <span className="text-[#3D405B] font-bold">Bursar Executive Profile</span>
-            </div>
-            <div className="flex flex-wrap items-center gap-3">
-              <h1 className="text-xl lg:text-2xl font-bold text-[#3D405B] tracking-tight">
-                Accountant Profile &amp; Financial Clearance Dossier
-              </h1>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
-                <ShieldCheck className="w-3.5 h-3.5" />
-                TIER-1 AUDIT LEVEL
-              </span>
-              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-700">
-                CLEARANCE: LEVEL-A UNRESTRICTED
-              </span>
-            </div>
-            <p className="text-xs text-slate-500 mt-1">
-              Statutory credentials, dual authorization co-signatory powers, counter till assignment, and cryptographic HSM token status.
-            </p>
+          <div>
+            <h1 className="text-xl lg:text-2xl font-bold text-[#3D405B] tracking-tight">
+              Accountant Profile
+            </h1>
           </div>
 
           {/* Quick Scope Actions */}

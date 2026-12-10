@@ -230,16 +230,7 @@ export default function ReportsAndAnalyticsPage() {
         {/* Hero Header */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2.5">
-              <h1 className="text-2xl font-bold tracking-tight text-slate-900">Reports &amp; Analytics</h1>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200/80">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                Data Lake v4.12 Synced
-              </span>
-            </div>
-            <p className="text-sm text-slate-500 mt-1">
-              Institutional intelligence, statutory compliance dossiers (NIRF/NAAC/ABET) &amp; automated dispatch center.
-            </p>
+            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">Reports &amp; Analytics</h1>
           </div>
 
           <div className="flex items-center gap-2.5 flex-wrap">
@@ -896,30 +887,6 @@ export default function ReportsAndAnalyticsPage() {
                   <Calendar className="w-4 h-4 text-slate-600" />
                   <span>Schedule to Auto-Email Queue</span>
                 </button>
-              </div>
-            </div>
-
-            {/* Security, FERPA & Compliance Guarantee Box */}
-            <div className="bg-white rounded-2xl border border-slate-200/80 shadow-xs p-5 space-y-3">
-              <div className="flex items-center gap-2 text-slate-900 font-bold">
-                <ShieldCheck className="w-5 h-5 text-indigo-600" />
-                <span className="text-xs uppercase tracking-wider font-bold">
-                  Security & Regulatory Seal
-                </span>
-              </div>
-              <p className="text-xs text-slate-500 leading-relaxed">
-                All exported datasets adhere strictly to FERPA, GDPR, and National Statutory Accreditation guidelines. Each generated batch is cryptographically stamped with SHA-256 checksums and logged to Campus Immutable Ledger <strong className="font-mono text-indigo-600">#APX-SEC-LOG-2024</strong>.
-              </p>
-              <div className="flex items-center gap-1.5 pt-1 flex-wrap">
-                <span className="px-2 py-0.5 rounded bg-slate-100 font-mono text-[10px] text-slate-600 font-bold border border-slate-200/60">
-                  FERPA SECURE
-                </span>
-                <span className="px-2 py-0.5 rounded bg-slate-100 font-mono text-[10px] text-slate-600 font-bold border border-slate-200/60">
-                  NAAC CRITERION-2
-                </span>
-                <span className="px-2 py-0.5 rounded bg-slate-100 font-mono text-[10px] text-slate-600 font-bold border border-slate-200/60">
-                  256-BIT ENCRYPTION
-                </span>
               </div>
             </div>
           </div>

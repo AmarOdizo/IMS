@@ -334,29 +334,14 @@ export default function AccountantPaymentHistoryPage() {
         <div className="absolute top-0 right-0 w-96 h-full bg-gradient-to-l from-amber-50/70 via-blue-50/40 to-transparent pointer-events-none"></div>
 
         <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-          <div className="space-y-2">
-            <div className="flex items-center gap-2 text-xs text-slate-500 font-medium">
-              <Link href="/accountant" className="text-amber-700 hover:underline">
-                Accounts Directorate
-              </Link>
-              <span>/</span>
-              <span>Transaction Auditing</span>
-              <span>/</span>
-              <span className="text-[#3D405B] font-bold">Cashier Daybook Journal</span>
-            </div>
-
-            <div>
-              <div className="flex flex-wrap items-center gap-2.5">
-                <h1 className="text-2xl sm:text-3xl font-bold text-[#3D405B] tracking-tight">
-                  Transaction Journal &amp; Fee Collection Daybook 📊
-                </h1>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-amber-50 text-amber-800 text-xs font-semibold rounded-full border border-amber-200">
-                  1,842 Vouchers Recorded
-                </span>
-              </div>
-              <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                Audited financial log of physical and electronic fee intakes, clearance timestamps, and ledger realization hashes.
-              </p>
+          <div>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <h1 className="text-xl sm:text-2xl font-bold text-[#3D405B] tracking-tight">
+                Transaction Journal &amp; Daybook
+              </h1>
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-amber-50 text-amber-800 text-xs font-semibold rounded-full border border-amber-200">
+                1,842 Vouchers
+              </span>
             </div>
           </div>
 

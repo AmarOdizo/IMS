@@ -285,26 +285,19 @@ Verified:   Yes (Counter Till #02 Cashier EMP-FIN-309)
             <div className="flex flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-50 text-emerald-700 text-xs font-semibold rounded-full border border-emerald-200">
                 <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
-                {tillLocked ? "Counter Till #02 Locked" : "Counter Till #02 Active"}
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-amber-50 text-amber-800 text-xs font-semibold rounded-full border border-amber-200">
-                Staff ID: EMP-FIN-309
+                {tillLocked ? "Counter Locked" : "Counter Active"}
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-slate-100 text-slate-700 text-xs font-semibold rounded-full">
-                AY 2025–26 &bull; Term II (Even)
-              </span>
-              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 bg-blue-50 text-blue-700 text-xs font-semibold rounded-full border border-blue-200">
-                <ShieldCheck className="w-3.5 h-3.5 text-blue-600" />
-                Ledger In Sync
+                AY 2025–26 &bull; Term II
               </span>
             </div>
 
             <div>
-              <h1 className="text-2xl sm:text-3xl font-bold text-[#3D405B] tracking-tight">
-                Welcome back, Mr. Rajesh Kumar! 💳
+              <h1 className="text-xl sm:text-2xl font-bold text-[#3D405B] tracking-tight">
+                Welcome back, Mr. Rajesh Kumar
               </h1>
               <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                Chief Accountant &amp; Bursar Cashier &bull; Accounts Directorate, Admin Block
+                Chief Accountant &bull; Accounts Directorate
               </p>
             </div>
           </div>

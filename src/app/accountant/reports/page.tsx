@@ -311,31 +311,10 @@ export default function AccountantReportsPage() {
       {/* Header Context Ribbon */}
       <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm mb-5">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
-          <div className="flex flex-col">
-            <div className="flex items-center gap-1.5 text-xs text-slate-500 mb-1.5 font-medium">
-              <Link href="/accountant" className="hover:text-[#3D405B] transition-colors">
-                Bursar Portal
-              </Link>
-              <span>/</span>
-              <span>Executive Intelligence</span>
-              <span>/</span>
-              <span className="text-[#3D405B] font-bold">Fiscal Reports &amp; Statutory Audits</span>
-            </div>
-            <div className="flex flex-wrap items-center gap-3">
-              <h1 className="text-xl lg:text-2xl font-bold text-[#3D405B] tracking-tight">
-                Financial Intelligence &amp; Statutory Fiscal Reports
-              </h1>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200">
-                <ShieldCheck className="w-3.5 h-3.5" />
-                SEC 12A / 80G AUDITED
-              </span>
-              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 text-slate-700">
-                AICTE FORM 10B
-              </span>
-            </div>
-            <p className="text-xs text-slate-500 mt-1">
-              Statutory institutional audit schedules, daily cashier reconciliations, bank balance statements, and university fee disclosures.
-            </p>
+          <div>
+            <h1 className="text-xl lg:text-2xl font-bold text-[#3D405B] tracking-tight">
+              Financial &amp; Fiscal Reports
+            </h1>
           </div>
 
           {/* Quick Scope Actions */}

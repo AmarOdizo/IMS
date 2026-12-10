@@ -71,10 +71,6 @@ export default function AdminDashboardPage() {
                 <span className="w-1.5 h-1.5 rounded-full bg-blue-600 animate-pulse"></span>
                 AY 2025–26
               </span>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 bg-emerald-50 text-emerald-700 text-xs font-semibold rounded-full border border-emerald-200/60">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-600"></span>
-                All Systems Operational
-              </span>
             </div>
 
             <h1 className="text-xl md:text-2xl font-bold text-[#3D405B] tracking-tight">

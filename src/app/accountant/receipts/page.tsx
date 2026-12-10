@@ -447,31 +447,10 @@ export default function AccountantFeeReceiptsPage() {
         <div className="absolute top-0 right-0 w-96 h-full bg-gradient-to-l from-amber-50/70 via-blue-50/40 to-transparent pointer-events-none"></div>
 
         <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-          <div className="space-y-2">
-            <div className="flex items-center gap-2 text-xs text-slate-500 font-medium">
-              <Link href="/accountant" className="text-amber-700 hover:underline">
-                Accounts Directorate
-              </Link>
-              <span>/</span>
-              <span>Receipts &amp; Counter Vouchers</span>
-              <span>/</span>
-              <span className="text-[#3D405B] font-bold">Fee Receipts Vault</span>
-            </div>
-
-            <div>
-              <div className="flex flex-wrap items-center gap-2.5">
-                <h1 className="text-2xl sm:text-3xl font-bold text-[#3D405B] tracking-tight">
-                  Official Fee Receipts &amp; Voucher Studio 🧾
-                </h1>
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-50 text-emerald-700 text-xs font-semibold rounded-full border border-emerald-200">
-                  <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
-                  Till #02 Active &bull; Cashier Verified
-                </span>
-              </div>
-              <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                Official institutional receipts vault. Generate, inspect, cryptographically verify, and print authenticated fee vouchers.
-              </p>
-            </div>
+          <div>
+            <h1 className="text-xl sm:text-2xl font-bold text-[#3D405B] tracking-tight">
+              Fee Receipts &amp; Vouchers
+            </h1>
           </div>
 
           {/* Action Buttons */}

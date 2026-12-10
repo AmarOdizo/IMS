@@ -1,4 +1,4 @@
-"use client";
+`"use client";
 
 import { useState } from "react";
 import {
@@ -396,16 +396,7 @@ export default function CampusNoticesPage() {
         {/* Hero Header */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2.5">
-              <h1 className="text-2xl font-bold tracking-tight text-slate-900">Notices & Bulletins</h1>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200/80">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                Broadcast Channels Active
-              </span>
-            </div>
-            <p className="text-sm text-slate-500 mt-1">
-              Institutional circulars, emergency advisories, academic notifications & multi-channel dispatch ledger.
-            </p>
+            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">Notices &amp; Bulletins</h1>
           </div>
 
           <div className="flex items-center gap-2.5 flex-wrap">

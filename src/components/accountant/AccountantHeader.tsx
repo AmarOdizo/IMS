@@ -107,30 +107,18 @@ export default function AccountantHeader({
         </button>
 
         <div className="flex flex-col min-w-0">
-          <div className="flex items-center gap-2">
-            <span className="font-headline text-xs sm:text-sm font-bold tracking-tight text-[#3D405B] leading-tight truncate">
-              Accounts Directorate
-            </span>
-            <span className="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 bg-amber-50 text-amber-800 text-[10px] font-bold rounded-md border border-amber-200">
-              Till #02
-            </span>
-          </div>
+          <span className="font-headline text-xs sm:text-sm font-bold tracking-tight text-[#3D405B] leading-tight truncate">
+            Accounts Directorate
+          </span>
           <span className="text-[11px] text-slate-500 font-medium truncate">
             Apex Institute &bull; {breadcrumbTitle}
           </span>
         </div>
 
-        {/* Desktop FY Badges */}
+        {/* Desktop FY Badge */}
         <div className="hidden xl:flex items-center gap-2 pl-4 border-l border-slate-200">
           <div className="px-2.5 py-1 bg-slate-100 text-slate-700 font-mono text-[11px] font-semibold rounded-lg">
             AY 2025-26
-          </div>
-          <div className="px-2.5 py-1 bg-slate-100 text-slate-600 font-mono text-[11px] font-semibold rounded-lg">
-            TERM II (EVEN)
-          </div>
-          <div className="flex items-center gap-1.5 px-2.5 py-1 bg-emerald-50 text-emerald-700 font-mono text-[11px] font-bold rounded-lg border border-emerald-200/60">
-            <span className="w-2 h-2 bg-emerald-500 inline-block rounded-full animate-pulse"></span>
-            <span>COUNTER OPEN</span>
           </div>
         </div>
       </div>

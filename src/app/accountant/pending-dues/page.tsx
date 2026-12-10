@@ -443,28 +443,14 @@ export default function AccountantPendingDuesPage() {
       {/* Top Context Ribbon & Strategic Header */}
       <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm mb-5">
         <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
-          <div className="flex flex-col">
-            <div className="flex items-center gap-1.5 text-xs text-slate-500 mb-1.5 font-medium">
-              <Link href="/accountant" className="hover:text-[#3D405B] transition-colors">
-                Bursar Portal
-              </Link>
-              <span>/</span>
-              <span>Arrear Management</span>
-              <span>/</span>
-              <span className="text-[#3D405B] font-bold">Defaulters &amp; Exam Holds</span>
-            </div>
-            <div className="flex flex-wrap items-center gap-3">
-              <h1 className="text-xl lg:text-2xl font-bold text-[#3D405B] tracking-tight">
-                Pending Dues &amp; Academic Examination Clearance Registry
-              </h1>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800 border border-rose-200">
-                <Ban className="w-3.5 h-3.5" />
-                {examHoldsCount} HALL TICKET HOLDS ACTIVE
-              </span>
-            </div>
-            <p className="text-xs text-slate-500 mt-1">
-              Real-time monitoring of overdue student accounts, semester examination barring directives, and rapid desk fee realizations.
-            </p>
+          <div className="flex flex-wrap items-center gap-3">
+            <h1 className="text-xl lg:text-2xl font-bold text-[#3D405B] tracking-tight">
+              Pending Dues &amp; Clearance Registry
+            </h1>
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-rose-800 border border-rose-200">
+              <Ban className="w-3.5 h-3.5" />
+              {examHoldsCount} HOLDS ACTIVE
+            </span>
           </div>
 
           {/* Top Tactical Actions */}

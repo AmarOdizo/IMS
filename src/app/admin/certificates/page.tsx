@@ -218,16 +218,7 @@ export default function CertificatesPage() {
         {/* Header Hero Section */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2">
-              <h1 className="text-2xl font-bold tracking-tight text-slate-900">Certificates &amp; Credentials</h1>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                Cryptographic Anchor Active
-              </span>
-            </div>
-            <p className="text-sm text-slate-500 mt-1">
-              Issue, verify, revoke, and manage tamper-proof academic credentials and completion certificates.
-            </p>
+            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">Certificates &amp; Credentials</h1>
           </div>
 
           <div className="flex items-center gap-2.5 flex-wrap">

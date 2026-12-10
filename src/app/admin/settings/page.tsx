@@ -170,16 +170,7 @@ export default function CampusSettingsPage() {
         {/* Hero Header */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
-            <div className="flex items-center gap-2.5 flex-wrap">
-              <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">Settings & Configuration</h1>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200/80">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                Config Engine v5.4 Active
-              </span>
-            </div>
-            <p className="text-xs sm:text-sm text-slate-500 mt-1">
-              Global institutional parameters, academic session governance, RBAC permissions & gateway telemetry.
-            </p>
+            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-slate-900">Settings &amp; Configuration</h1>
           </div>
 
           <div className="flex items-center gap-2 sm:gap-2.5 flex-wrap">
